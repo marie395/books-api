@@ -1,3 +1,5 @@
+//Author: Tsamo Rooswell
+
 /*
 1. Le middleware d'erreur doit avoir
 4 paramètres (err, req, res, next)
